@@ -1,5 +1,5 @@
 # BBAI Tethering
-By default BeagleBone AI provides tethering service to browse internet during connection to the plate via WiFi. 
+By default BeagleBone AI provides tethering service to browse internet during connection to the board via WiFi. 
 It's good idea to change the defaults of your AP for security reasons.
 
 ### Whats going on
