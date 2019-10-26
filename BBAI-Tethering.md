@@ -2,7 +2,7 @@
 By default BeagleBone AI provides tethering service to browse internet during connection to the board via WiFi. 
 It's good idea to change the defaults of your AP for security reasons.
 
-### Whats going on
+### What's going on
 First lets look what services currently available, for that purpose use build in services manager **systemctl**.
 
 `~ systemctl -a`
